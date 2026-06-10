@@ -1,5 +1,4 @@
-<h1 align="center">PARTHHH </h1>
-<h3 align="center">CS @Colby 🌊</h3>
+<h1 align="center">Parth</h1>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=parthlovestech&label=Profile%20views&color=0e75b6&style=flat" alt="parthlovestech" /> </p>
 
