@@ -1,49 +1,44 @@
 <div align="center">
 
-# Parth Thapa Chhetri
-
-Computer Science &amp; Math @ Colby College · Nepal → Maine
+# Parth Thapa Chhetri 🇳🇵
+**Computer Science & Math @ Colby College**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-thapa-chhetri/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pthapa29@colby.edu)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:parth.thapa.chhetri@gmail.com)
 [![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=vercel&logoColor=white)](http://parth.com.np)
 
 </div>
 
-<br>
+---
 
-I'm a sophomore studying CS and Math, building full-stack systems and automation tools, and moving toward quantitative finance / software engineering. Recent work: an AI-powered legal citation tool (DavisAI Summer Bridges), a database and educational platform for the Khumbu Climbing Centre, and a schools data platform for Nepal STEM Alliance.
+I'm a sophomore studying CS and Math, building full-stack systems and automation tools, with a strong focus on **quantitative finance** and **software engineering**. 
 
-**Currently:** deep in data structures, multivariable calc, and probability — prepping for quant/SWE internships for Summer 2027.
+### Recent Work
+* **Davis Legal Workspace:** Built an AI-assisted legal review platform using React and FastAPI to extract legal structures and surface transparent review candidates.
+* **Lokala:** Developed a cross-platform B2B and consumer web application enabling local businesses to execute targeted advertising and member-exclusive rewards.
+* **BTB (Healthcare Agent):** Engineered an autonomous revenue-cycle agent using TypeScript, React, and the Claude API to automate insurance denial ingestion and appeal drafting.
 
-<br>
+**Currently:** Deep in data structures, multivariable calc, and probability — prepping for quant/SWE internships for Summer 2027.
 
-### Pinned work
+### Featured Projects
+Check out my pinned repositories below, or view detailed write-ups on my [Resume](http://parth.com.np/resume) and [Portfolio](http://parth.com.np).
 
-Pinned below — full write-ups on my [resume](http://parth.com.np/resume) and [portfolio](http://parth.com.np).
-
-<br>
-
-### Stack
-
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="36" height="36"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="36" height="36"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="36" height="36"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="36" height="36"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="36" height="36"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="36" height="36"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="Git" width="36" height="36"/>
-</p>
+### Tech Stack
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,mysql,linux,git" alt="Tech Stack" />
+</a>
 
 <br>
+
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parthlovestech&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6" alt="stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthlovestech&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=3B82F6" alt="top langs" height="165"/>
+  <br>
+  <i>"उद्देश्य के लिनु? उडी छुनु चन्द्र एक।"</i><br><br>
+  <b>"What should one's goal be? To fly high and touch the moon itself."</b><br>
+  <span style="color: gray; font-size: 0.9em;">— Laxmi Prasad Devkota</span>
+  <br><br>
 </div>
-
-<br>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=parthlovestech&label=Profile+views&color=3B82F6&style=flat" alt="profile views"/>
