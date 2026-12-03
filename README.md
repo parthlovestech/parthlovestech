@@ -37,6 +37,7 @@ I'm a sophomore at Colby College studying Computer Science and Mathematics. I'm 
 | --- | --- |
 | [Network Protocol Latency](https://github.com/parthlovestech/network-protocol-latency) | Experimental benchmarking of UDP, TCP, HTTP, HTTPS, and persistent TCP connections. |
 | [UDP Ping Tool](https://github.com/parthlovestech/udp-ping-tool) | Network diagnostic tool measuring round-trip latency, packet loss, and response statistics. |
+| [IPv4 Subnet Calculator](https://github.com/parthlovestech/ipv4-subnet-calculator) | Web-based subnet calculator using bitwise arithmetic and Python–Node.js integration. |
 
 #### Software Development & AI
 
