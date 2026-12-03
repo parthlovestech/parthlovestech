@@ -1,7 +1,7 @@
 <div align="center">
 
 # Parth Thapa Chhetri 🇳🇵
-**Computer Science & Math @ Colby College**
+CS & Math student @ Colby College | Applied ML, environmental computation, data science, and software development.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-thapa-chhetri/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:parth.thapa.chhetri@gmail.com)
