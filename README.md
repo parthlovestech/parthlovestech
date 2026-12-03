@@ -16,9 +16,7 @@ I'm a sophomore studying CS and Math, building full-stack systems and automation
 ### Recent Work
 * **Davis Legal Workspace:** Built an AI-assisted legal review platform using React and FastAPI to extract legal structures and surface transparent review candidates.
 * **Lokala:** Developed a cross-platform B2B and consumer web application enabling local businesses to execute targeted advertising and member-exclusive rewards.
-* **BTB (Healthcare Agent):** Engineered an autonomous revenue-cycle agent using TypeScript, React, and the Claude API to automate insurance denial ingestion and appeal drafting.
 
-**Currently:** Deep in data structures, multivariable calc, and probability — prepping for quant/SWE internships for Summer 2027.
 
 ### Featured Projects
 Check out my pinned repositories below, or view detailed write-ups on my [Resume](http://parth.com.np/resume) and [Portfolio](http://parth.com.np).
